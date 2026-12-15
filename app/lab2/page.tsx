@@ -12,7 +12,7 @@ export default function Lab2() {
   return (
     <main className={styles.main}>
       <div className={styles.card}>
-        <h2>Fitts' Law</h2>
+        <h2>Fitts' Law Activity</h2>
         <p>In today's activity, you will be testing out Fitts' law for yourself. Your task is to do the following:</p>
         <ol>
           <li>Conduct your own Fitts' law experiment, using whichever pointing device you normally use. Take note of the pattern of results you get.</li>
