@@ -22,8 +22,8 @@ export default function Home() {
 
       <div className={styles.description}>
       <p>This is a course website to compile resources and lab assignments for INFO 463 at the University 
-          of Washington, as taught by me (Spencer). Here, you will find links to all your lab assignments,
-          which will typically involve trying out various input devices and techniques on your own machine.
+          of Washington, as taught by me (Spencer). Here, you will find links to all of the activities you 
+          need to complete coursework in my class.
         </p>
       </div>
 
@@ -35,9 +35,8 @@ export default function Home() {
           rel="noopener noreferrer"
         >
           <h2>
-            Lab 1 <span>-&gt;</span>
+            Affordances <span>-&gt;</span>
           </h2>
-          <p>Affordances</p>
         </a>
 
         <a
@@ -47,9 +46,8 @@ export default function Home() {
           rel="noopener noreferrer"
         >
           <h2>
-            Lab 2 <span>-&gt;</span>
+            Fitt's Law <span>-&gt;</span>
           </h2>
-          <p>A Fitts law experiment</p>
         </a>
 
         <a
@@ -59,9 +57,8 @@ export default function Home() {
           rel="noopener noreferrer"
         >
           <h2>
-            Lab 3 <span>-&gt;</span>
+            Pointing Techniques <span>-&gt;</span>
           </h2>
-          <p>Evaluating pointing techniques</p>
         </a>
 
         <a
@@ -71,9 +68,8 @@ export default function Home() {
           rel="noopener noreferrer"
         >
           <h2>
-            Lab 4 <span>-&gt;</span>
+            Conjunctive Search <span>-&gt;</span>
           </h2>
-          <p>Conjunctive search</p>
         </a>
 
         <a
@@ -83,9 +79,8 @@ export default function Home() {
           rel="noopener noreferrer"
         >
           <h2>
-            Lab 5 <span>-&gt;</span>
+            Text Entry <span>-&gt;</span>
           </h2>
-          <p>Evaluating text entry</p>
         </a>
 
         <a
@@ -95,9 +90,8 @@ export default function Home() {
           rel="noopener noreferrer"
         >
           <h2>
-            Lab 6 <span>-&gt;</span>
+            Working with pens <span>-&gt;</span>
           </h2>
-          <p>Working with pens</p>
         </a>
 
         <a
@@ -107,9 +101,8 @@ export default function Home() {
           rel="noopener noreferrer"
         >
           <h2>
-            Lab 7 <span>-&gt;</span>
+            A Tiny Display <span>-&gt;</span>
           </h2>
-          <p>A tiny display</p>
         </a>
 
         <a
@@ -119,9 +112,8 @@ export default function Home() {
           rel="noopener noreferrer"
         >
           <h2>
-            Lab 8 <span>-&gt;</span>
+            Surface Input <span>-&gt;</span>
           </h2>
-          <p>Surface input</p>
         </a>
 
         <a
@@ -133,7 +125,6 @@ export default function Home() {
           <h2>
             Trail Making Task <span>-&gt;</span>
           </h2>
-          <p>How fast can you do it?</p>
         </a>
 
         <a
@@ -143,9 +134,8 @@ export default function Home() {
           rel="noopener noreferrer"
         >
           <h2>
-            Lab 10 <span>-&gt;</span>
+            Reflection <span>-&gt;</span>
           </h2>
-          <p>Reflection</p>
         </a>
 
       </div>

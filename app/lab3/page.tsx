@@ -12,8 +12,8 @@ export default function Lab3() {
   return (
     <main className={styles.main}>
       <div className={styles.card}>
-        <h2>Lab 3: Evaluating Pointing Devices</h2>
-        <p>In this week's lab, you will be comparing <b>two</b> different pointing devices. To complete this lab, do the following:</p>
+        <h2>Evaluating Pointing Devices</h2>
+        <p>In today's activity, you will be comparing <b>two</b> different pointing devices. To complete this lab, do the following:</p>
         <ol>
           <li>Pick two different pointing devices (note that if you do not have two different devices, you can use two different levels of mouse sensitivity on your computer, or compare your right hand and left hand).</li>
           <li>Complete both a Fitts' law task and a steering task below, using <b>both of your two devices</b>.</li>

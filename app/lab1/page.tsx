@@ -11,8 +11,8 @@ export default function Lab1() {
   return (
     <main className={styles.main}>
       <div className={styles.card}>
-        <h2>Lab 1: Affordances</h2>
-        <p>In this week's lab, you will be thinking about the idea of an affordance. For <b>each</b> example below, answer the following questions</p>
+        <h2>Affordances Activity</h2>
+        <p>In today's activity, you will be thinking about the idea of an affordance. For <b>each</b> example below, answer the following questions</p>
         <ol>
           <li>What interactions are <i>possible</i>?</li>
           <li>What interactions would you <i>expect</i> to be possible ?</li>
