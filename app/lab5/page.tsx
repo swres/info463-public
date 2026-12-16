@@ -175,14 +175,14 @@ function MSDExperiment() {
 
 function KSPCResults() {
   let total_time = 0
-  let total_chars = target_string.length*num_trials
+  let total_chars = (target_string.length - 1)*num_trials
   let total_ks = 0
   for (let i = 0; i < kspc_trials.length; i++) {
     total_time += kspc_trials[i].data[kspc_trials[i].data.length-1].time
     total_ks += kspc_trials[i].ks
   }
-  let wpm = ((total_chars - 1)/(total_time/1000))*60*(1/5)
-  let kspc = total_chars / total_ks
+  let wpm = ((total_chars)/(total_time/1000))*60*(1/5)
+  let kspc = total_ks / total_chars
   return (
     <div>
       <p><b>Total time:</b> {total_time} milliseconds! (or {total_time/1000} seconds)</p>
@@ -258,9 +258,10 @@ function KSPCExperiment() {
     return (
     <div>
       <div className={styles.card}>
-        <h2>No corrections allowed</h2>
-        <p>In this task, you cannot press "backspace." Your accuracy will be calculated using minimum string distance (MSD). Your trial will
-          start as soon as you type the first character. When you're done, press the "enter" button to get your results.
+        <h2>No mistakes allowed</h2>
+        <p>In this task, you cannot complete a trial without the string being totally correct. Your accuracy will be calculated 
+          using minimum keystrokes per character (KSPC). Your trial will start as soon as you type the first character. When you're done,
+          press the "enter" button to get your results.
         </p>
         <br></br>
         <p><b>Trial</b> {cur_kspc_trial} out of {num_trials}</p>
